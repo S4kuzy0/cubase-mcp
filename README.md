@@ -44,3 +44,7 @@ DirectAccess 工具先读取通道对象和插件槽，写入时重新检查轨�
 冷启动后如果收到 `NO_CUBASE_FEEDBACK`，这一安装曾通过 **Reload Scripts** 恢复通信。播放与停止均已复验，冷启动自动恢复仍待验证。
 
 详见 [同类项目对比](docs/comparison.md)、[MIDI Loop 工作流](docs/cubase-midi-loop-workflow.md)和[项目记录](docs/project-memory.md)。
+
+## 许可
+
+本项目的原创代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 许可。第三方组件沿用各自的许可，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
